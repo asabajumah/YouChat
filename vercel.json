@@ -1,0 +1,6 @@
+{
+  "rewrites": [
+    { "source": "/adminpass", "destination": "/index.html" },
+    { "source": "/adminpass/", "destination": "/index.html" }
+  ]
+}
